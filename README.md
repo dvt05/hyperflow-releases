@@ -1,13 +1,13 @@
 # HyperFlow — Trải nghiệm Hyper Island & Live Updates cho Xiaomi HyperOS
 
-[![Latest Release](https://img.shields.io/github/v/release/dd552xx3-hub/hyperflow-releases?label=T%E1%BA%A3i%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t&style=for-the-badge&color=10B981)](https://github.com/dd552xx3-hub/hyperflow-releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/dvt05/hyperflow-releases?label=T%E1%BA%A3i%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t&style=for-the-badge&color=10B981)](https://github.com/dvt05/hyperflow-releases/releases/latest)
 [![Android](https://img.shields.io/badge/Android-15%20%E2%80%93%2017-14171F?style=for-the-badge&logo=android&logoColor=10B981)](#yêu-cầu-hệ-thống)
 [![HyperOS](https://img.shields.io/badge/Xiaomi-HyperOS%203%20%2F%204-14171F?style=for-the-badge)](#hướng-dẫn-cài-đặt-nhanh)
 [![Bank Safe](https://img.shields.io/badge/An%20to%C3%A0n%20Ng%C3%A2n%20h%C3%A0ng-100%25-10B981?style=for-the-badge)](#%EF%B8%8F-cam-kết-an-toàn-ngân-hàng--riêng-tư)
 
 **HyperFlow** là ứng dụng miễn phí dành cho điện thoại **Xiaomi HyperOS**, mang lại trải nghiệm **Dynamic Island / Hyper Island** mượt mà dựa trên chuẩn gốc **Android 16 / 17 Live Updates** (`POST_PROMOTED_NOTIFICATIONS` + `ProgressStyle`) — siêu nhẹ (~680 KB), không quảng cáo, không cần Root/Shizuku và tuân thủ nghiêm chuẩn an toàn ngân hàng.
 
-👉 **[Tải file APK mới nhất tại đây (Releases)](https://github.com/dd552xx3-hub/hyperflow-releases/releases/latest)**
+👉 **[Tải file APK mới nhất tại đây (Releases)](https://github.com/dvt05/hyperflow-releases/releases/latest)**
 
 ---
 
@@ -63,7 +63,7 @@ HyperFlow được thiết kế sạch 100% để **không bao giờ xung đột
 
 ## ⚙️ Hướng dẫn cài đặt nhanh
 
-1. Tải file `HyperFlow-vX.Y.Z.apk` mới nhất trong mục **[Releases](https://github.com/dd552xx3-hub/hyperflow-releases/releases/latest)** và cài đặt.
+1. Tải file `HyperFlow-vX.Y.Z.apk` mới nhất trong mục **[Releases](https://github.com/dvt05/hyperflow-releases/releases/latest)** và cài đặt.
 2. Mở **HyperFlow** → bấm cấp các quyền chuẩn trong thẻ **Kiểm tra quyền & kết nối**:
    - **Quyền Thông báo** (`POST_NOTIFICATIONS`)
    - **Live Updates / Thông báo trực tiếp** (`POST_PROMOTED_NOTIFICATIONS`)
@@ -80,7 +80,7 @@ HyperFlow được thiết kế sạch 100% để **không bao giờ xung đột
 - **Làm sao dùng ảnh động GIF/WebP làm icon bên trái?**  
   Mở **HyperFlow → Studio → Nhập ảnh từ máy**, chọn file `.gif` hoặc `.webp` động (tối đa 8 khung màu gốc) và chọn tốc độ mượt/vừa/tiết kiệm ở mục **Hiệu ứng & Hình động**.
 - **Làm sao cập nhật bản mới?**  
-  Mở tab **Tổng quan → Cập nhật OTA → Kiểm tra ngay**, hoặc theo dõi trực tiếp mục **[Releases](https://github.com/dd552xx3-hub/hyperflow-releases/releases)** tại đây.
+  Mở tab **Tổng quan → Cập nhật OTA → Kiểm tra ngay**, hoặc theo dõi trực tiếp mục **[Releases](https://github.com/dvt05/hyperflow-releases/releases)** tại đây.
 
 ---
 

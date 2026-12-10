@@ -132,7 +132,7 @@
     <span class="ver" id="ver">Đang kiểm tra phiên bản mới nhất…</span>
   </header>
 
-  <a class="btn primary" id="dl" href="https://github.com/dd552xx3-hub/hyperflow-releases/releases/latest" rel="noopener">
+  <a class="btn primary" id="dl" href="https://github.com/dvt05/hyperflow-releases/releases/latest" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
     <span class="label">Tải APK mới nhất<span class="sub" id="dlsub">Miễn phí · Không quảng cáo</span></span>
   </a>
@@ -143,7 +143,7 @@
   </a>
 
   <div class="row">
-    <a class="btn" href="https://github.com/dd552xx3-hub/hyperflow-releases/issues/new" rel="noopener">
+    <a class="btn" href="https://github.com/dvt05/hyperflow-releases/issues/new" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg>
       <span class="label">Báo lỗi</span>
     </a>
@@ -179,13 +179,13 @@
     <h2>Báo lỗi &amp; Góp ý tính năng</h2>
     <p class="hint">Gửi báo lỗi qua GitHub Issues hoặc gửi email trực tiếp tới <b>dd552xx3@gmail.com</b>.</p>
     <div class="row">
-      <a class="btn" href="https://github.com/dd552xx3-hub/hyperflow-releases/issues/new" rel="noopener">Mở GitHub Issues</a>
+      <a class="btn" href="https://github.com/dvt05/hyperflow-releases/issues/new" rel="noopener">Mở GitHub Issues</a>
       <button class="btn" type="button" id="copyMail">Chép email</button>
     </div>
   </section>
 
   <footer>
-    © HyperFlow · <a href="https://github.com/dd552xx3-hub/hyperflow-releases/releases" rel="noopener">Tất cả phiên bản</a>
+    © HyperFlow · <a href="https://github.com/dvt05/hyperflow-releases/releases" rel="noopener">Tất cả phiên bản</a>
   </footer>
 </div>
 
@@ -217,7 +217,7 @@
   });
 
   // Resolve the newest APK asset so the main button downloads directly (falls back to the Releases page).
-  fetch("https://api.github.com/repos/dd552xx3-hub/hyperflow-releases/releases/latest", {
+  fetch("https://api.github.com/repos/dvt05/hyperflow-releases/releases/latest", {
     headers: { "Accept": "application/vnd.github+json" }
   }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rel) {
     if (!rel) throw new Error("no release");
