@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
-<title>HyperFlow — Hyper Island cho Xiaomi HyperOS</title>
-<meta name="description" content="HyperFlow: Hyper Island & Live Updates cho Xiaomi HyperOS 3/4. Miễn phí, không quảng cáo, không Root, an toàn ngân hàng.">
-<meta property="og:title" content="HyperFlow — Hyper Island cho Xiaomi HyperOS">
-<meta property="og:description" content="Miễn phí · Không quảng cáo · Không Root · An toàn ngân hàng & VNeID">
+<title>HyperFlow — Dynamic Island &amp; Live Updates cho Android 16–17</title>
+<meta name="description" content="HyperFlow mang trải nghiệm Dynamic Island tiện lợi lên Android 16–17 (tối ưu cho Xiaomi HyperOS 3/4). Siêu nhẹ ~1.4 MB, miễn phí, không quảng cáo, không Root/Shizuku, an toàn app Ngân hàng &amp; VNeID.">
+<meta property="og:title" content="HyperFlow — Dynamic Island cho Android 16–17">
+<meta property="og:description" content="Siêu nhẹ ~1.4 MB · Tắt màn hình tự dừng không hao pin · Không Root/Shizuku · An toàn app Ngân hàng &amp; VNeID">
 <meta property="og:type" content="website">
 <style>
   :root {
@@ -20,10 +20,12 @@
     --muted: #8A909C;
     --accent: #10B981;
     --accent-2: #34D399;
+    --sky: #38BDF8;
     --warn: #FBBF24;
     --radius: 18px;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
   html, body { margin: 0; background: var(--bg); color: var(--text); }
   body {
     font-family: -apple-system, "Segoe UI", Roboto, "MiSans", "Noto Sans", sans-serif;
@@ -46,21 +48,25 @@
 
   header { text-align: center; padding: 18px 0 8px; }
   .pill {
-    width: 168px; height: 44px; margin: 0 auto 18px;
+    width: 176px; height: 44px; margin: 0 auto 18px;
     background: #000; border: 1px solid var(--border); border-radius: 999px;
     display: flex; align-items: center; justify-content: space-between; padding: 0 8px;
-    box-shadow: 0 0 0 1px #000, 0 10px 40px rgba(16, 185, 129, 0.18);
+    box-shadow: 0 0 0 1px #000, 0 10px 40px rgba(16, 185, 129, 0.22);
   }
   .pill .dot {
     width: 28px; height: 28px; border-radius: 50%;
     background: radial-gradient(circle at 35% 35%, var(--accent-2), var(--accent));
     display: grid; place-items: center;
   }
-  .pill .chip { font-weight: 700; font-size: 14px; color: var(--accent-2); padding-right: 6px; }
-  h1 { font-size: 30px; margin: 0; letter-spacing: -0.02em; }
-  .tagline { color: var(--body); margin: 6px 0 0; font-size: 15px; }
-  .ver { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--muted);
-         border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; }
+  .pill .chip { font-weight: 700; font-size: 13.5px; color: var(--accent-2); padding-right: 6px; }
+  h1 { font-size: 31px; margin: 0; letter-spacing: -0.02em; }
+  .tagline { color: var(--body); margin: 8px 0 0; font-size: 15px; }
+  .tagline b { color: var(--text); }
+  .tagline-sub { display: block; color: var(--muted); font-size: 13.5px; margin-top: 3px; }
+  .ver {
+    display: inline-block; margin-top: 12px; font-size: 13px; color: var(--muted);
+    border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px;
+  }
 
   .btn {
     display: flex; align-items: center; justify-content: center; gap: 10px;
@@ -73,7 +79,7 @@
   .btn:active { transform: scale(0.98); }
   .btn.primary { background: var(--accent); border-color: var(--accent); color: #04130D; font-size: 17px; }
   .btn svg { width: 20px; height: 20px; flex: none; }
-  .sub { display: block; font-size: 12.5px; font-weight: 500; opacity: .8; }
+  .sub { display: block; font-size: 12.5px; font-weight: 500; opacity: .82; }
   .btn .label { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.25; }
   .primary .label { align-items: center; }
 
@@ -81,10 +87,61 @@
     background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
     padding: 18px; margin-top: 16px;
   }
-  .card h2 { font-size: 17px; margin: 0 0 10px; }
+  .card h2 { font-size: 17px; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .card-lead { color: var(--body); font-size: 14px; margin: 0 0 14px; }
+
+  .feat-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .feat-list li {
+    display: flex; gap: 12px; align-items: flex-start;
+    padding: 11px 12px; border-radius: 14px;
+    background: var(--card-2); border: 1px solid rgba(255, 255, 255, 0.04);
+  }
+  .feat-ic {
+    width: 34px; height: 34px; border-radius: 10px; flex: none;
+    display: grid; place-items: center;
+    background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.28);
+    color: var(--accent-2);
+  }
+  .feat-ic.sky {
+    background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.30);
+    color: var(--sky);
+  }
+  .feat-ic.warn {
+    background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.30);
+    color: var(--warn);
+  }
+  .feat-ic svg { width: 18px; height: 18px; }
+  .feat-body { font-size: 13.8px; color: var(--body); line-height: 1.45; }
+  .feat-body b { display: block; color: var(--text); font-size: 14.5px; margin-bottom: 2px; }
+
+  .metric-strip {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px;
+  }
+  .metric {
+    background: var(--card-2); border: 1px solid var(--border); border-radius: 13px;
+    padding: 10px 8px; text-align: center;
+  }
+  .metric strong { display: block; font-size: 16px; color: var(--accent-2); line-height: 1.2; }
+  .metric span { display: block; font-size: 11.8px; color: var(--muted); margin-top: 3px; }
+
   .badges { display: flex; flex-wrap: wrap; gap: 8px; }
-  .badge { font-size: 13px; color: var(--accent-2); background: rgba(16,185,129,.1);
-           border: 1px solid rgba(16,185,129,.35); border-radius: 999px; padding: 5px 11px; }
+  .badge {
+    font-size: 13px; color: var(--accent-2); background: rgba(16, 185, 129, .1);
+    border: 1px solid rgba(16, 185, 129, .35); border-radius: 999px; padding: 5px 11px;
+  }
+
+  .compat-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .compat-list li {
+    font-size: 13.8px; color: var(--body); line-height: 1.5;
+    padding: 11px 12px; border-radius: 13px;
+    background: var(--card-2); border: 1px solid var(--border);
+  }
+  .compat-list li.highlight {
+    background: rgba(251, 191, 36, 0.08);
+    border-color: rgba(251, 191, 36, 0.35);
+  }
+  .compat-list b { color: var(--text); }
+  .compat-list li.highlight b { color: var(--warn); }
 
   ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
   ol.steps li { position: relative; padding: 0 0 14px 40px; color: var(--body); font-size: 14.5px; }
@@ -101,11 +158,13 @@
   .row { display: flex; gap: 10px; }
   .row .btn { margin-top: 10px; }
 
-  .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom));
-           transform: translateX(-50%) translateY(20px); opacity: 0;
-           background: var(--card-2); border: 1px solid var(--border); color: var(--text);
-           padding: 10px 16px; border-radius: 999px; font-size: 14px;
-           transition: all .2s ease; pointer-events: none; z-index: 20; }
+  .toast {
+    position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom));
+    transform: translateX(-50%) translateY(20px); opacity: 0;
+    background: var(--card-2); border: 1px solid var(--border); color: var(--text);
+    padding: 10px 16px; border-radius: 999px; font-size: 14px;
+    transition: all .2s ease; pointer-events: none; z-index: 20;
+  }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
   footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 22px; }
@@ -125,16 +184,19 @@
       <span class="dot">
         <svg viewBox="0 0 24 24" width="16" height="16" fill="#04130D"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>
       </span>
-      <span class="chip">72%</span>
+      <span class="chip">Android 16–17</span>
     </div>
     <h1>HyperFlow</h1>
-    <p class="tagline">Hyper Island &amp; Live Updates cho Xiaomi HyperOS 3 / 4</p>
+    <p class="tagline">
+      Trải nghiệm Dynamic Island &amp; Live Updates cho <b>Android 16 – 17</b>
+      <span class="tagline-sub">Tối ưu nhất cho Xiaomi HyperOS 3 / 4 · Miễn phí · Không quảng cáo</span>
+    </p>
     <span class="ver" id="ver">Đang kiểm tra phiên bản mới nhất…</span>
   </header>
 
   <a class="btn primary" id="dl" href="https://github.com/dvt05/hyperflow-releases/releases/latest" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-    <span class="label">Tải APK mới nhất<span class="sub" id="dlsub">Miễn phí · Không quảng cáo</span></span>
+    <span class="label">Tải APK mới nhất<span class="sub" id="dlsub">Siêu nhẹ ~1.4 MB · Miễn phí · Không quảng cáo</span></span>
   </a>
 
   <a class="btn" id="dlDrive" href="https://drive.google.com/drive/folders/1UDb7kH2zJdxRANDeg8jzpiF_ZkdNy26R" target="_blank" rel="noopener">
@@ -149,7 +211,7 @@
 
   <a class="btn" href="#cai-dat">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-1.5z"/><path d="M8 7h6"/></svg>
-    <span class="label">Hướng dẫn cài đặt</span>
+    <span class="label">Hướng dẫn cài đặt &amp; lưu ý tương thích</span>
   </a>
 
   <div class="row">
@@ -163,31 +225,124 @@
     </a>
   </div>
 
+  <section class="card" id="tinh-nang">
+    <h2>Tính năng nổi bật</h2>
+    <p class="card-lead">Biến thanh trạng thái thành đảo động tiện dụng như Dynamic Island — hoạt động bằng API <b>Live Updates</b> gốc của Android 16–17.</p>
+    <ul class="feat-list">
+      <li>
+        <span class="feat-ic sky" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L7 20"/></svg>
+        </span>
+        <div class="feat-body">
+          <b>Tự đổi icon PNG / GIF &amp; hiệu ứng viền sáng</b>
+          Gắn ảnh cá nhân, chọn kho icon hoặc gõ chữ lên đảo ngay trong Studio; hỗ trợ viền sáng Pulse / Highlight / Tự động trên HyperIsland.
+        </div>
+      </li>
+      <li>
+        <span class="feat-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="13" height="10" rx="5"/><circle cx="19" cy="12" r="3"/></svg>
+        </span>
+        <div class="feat-body">
+          <b>Chạy song song HyperIsland gốc — không đè đảo</b>
+          Hiển thị đồng thời cạnh đảo nhạc/hệ thống (SoundCloud, Spotify…) mà không chiếm chỗ hay làm mất đảo gốc của máy.
+        </div>
+      </li>
+      <li>
+        <span class="feat-ic warn" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7L5 12v5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg>
+        </span>
+        <div class="feat-body">
+          <b>Đặt xe &amp; Giao hàng trực tiếp</b>
+          Hiển thị tiến trình chuyến đi và giờ dự kiến cho Grab, Xanh SM, Be, ShopeeFood, Ahamove, Lalamove, Gojek, TADA…
+        </div>
+      </li>
+      <li>
+        <span class="feat-ic sky" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+        </span>
+        <div class="feat-body">
+          <b>Tin nhắn trả lời nhanh &amp; Cuộc gọi VoIP</b>
+          Đọc và bấm <b>Trả lời</b> tin Zalo, Messenger, Telegram ngay trên đảo; điều khiển Loa / Mic khi gọi VoIP.
+        </div>
+      </li>
+      <li>
+        <span class="feat-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </span>
+        <div class="feat-body">
+          <b>Sao chép OTP 1 chạm &amp; Biến động số dư</b>
+          Tự tách mã OTP để bấm sao chép nhanh (ẩn lịch sử clipboard, chỉ xử lý trong RAM) và xem gọn thông báo số dư.
+        </div>
+      </li>
+      <li>
+        <span class="feat-ic warn" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+        </span>
+        <div class="feat-body">
+          <b>Sạc nhanh, Thông số, Tải tệp, Tai nghe &amp; Quay màn hình</b>
+          Xem Pin %, Công suất (W), Nhiệt độ (°C), RAM, Thời tiết, tiến độ tải app, pin tai nghe Bluetooth và còn rất nhiều tùy chỉnh sâu bên trong app.
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card" id="hieu-nang">
+    <h2>Siêu nhẹ &amp; Tiết kiệm pin thông minh</h2>
+    <div class="metric-strip">
+      <div class="metric"><strong>~1.4 MB</strong><span>Native Java thuần</span></div>
+      <div class="metric"><strong>0% nền thừa</strong><span>Tắt màn tự dừng</span></div>
+      <div class="metric"><strong>Tức thì</strong><span>Mở khóa chạy lại</span></div>
+    </div>
+    <p class="hint" style="color:var(--body);font-size:14px;line-height:1.5">
+      Khi <b>tắt màn hình</b>, HyperFlow tự động dừng toàn bộ bộ đếm, cảm biến và vòng lặp cập nhật nên <b>không đánh thức CPU và không tụt pin qua đêm</b>. Khi mở màn hình, đảo tự nối lại mượt mà theo sự kiện thực tế.
+    </p>
+  </section>
+
   <section class="card">
     <h2>An toàn tuyệt đối</h2>
     <div class="badges">
       <span class="badge">Không Root / Shizuku</span>
       <span class="badge">Không Trợ năng</span>
       <span class="badge">Không vẽ đè</span>
-      <span class="badge">Chạy cùng app Ngân hàng &amp; VNeID</span>
+      <span class="badge">An toàn app Ngân hàng &amp; VNeID</span>
       <span class="badge">Không thu thập dữ liệu</span>
     </div>
+    <p class="hint" style="margin-top:10px">
+      Không xin quyền Trợ năng (Accessibility) hay vẽ đè màn hình nên không bị ứng dụng Ngân hàng và VNeID chặn.
+    </p>
+  </section>
+
+  <section class="card" id="tuong-thich">
+    <h2>Lưu ý tương thích &amp; Mẹo nhanh</h2>
+    <ul class="compat-list">
+      <li class="highlight">
+        <b>Yêu cầu Android 16 – 17 để hiện đảo:</b> Tính năng đẩy đảo động dựa trên API <b>Live Updates</b> gốc mới có từ Android 16 (tối ưu nhất cho <b>Xiaomi HyperOS 3 / 4</b>). Thiết bị chạy <b>Android 15 trở xuống</b> có thể cài app nhưng hệ thống chưa hỗ trợ hiển thị thành đảo/chip.
+      </li>
+      <li>
+        <b>Muốn hiện đảo trên màn hình khóa:</b> Mặc định HyperFlow bật <i>Ẩn thông báo trên màn hình khóa</i> để bảo mật. Nếu muốn đảo vẫn hiện/bung khi khóa máy, vào <b>Tổng quan → Cài đặt chung → Tắt "Ẩn thông báo trên màn hình khóa"</b>.
+      </li>
+      <li>
+        <b>Đảo Thông số bật liên tục ở đâu?</b> Vào tab <b>Tổng quan → Đảo của bạn → chạm thẻ "Thông số"</b> để bật/tắt công tắc <i>Đảo Thông số máy (luôn hiện)</i>.
+      </li>
+      <li>
+        <b>Máy Samsung (One UI 8 / Android 16+):</b> Samsung mặc định khóa danh sách trắng cho Now Bar. Cần bật <b>Live notifications for all apps</b> trong <i>Tùy chọn nhà phát triển</i>, bật HyperFlow trong <i>Now bar → Thông báo trực tiếp</i>, đồng thời tắt <i>Ẩn màn hình khóa</i> và chọn độ rộng <b>1 thông số</b> ở tab <i>Studio</i>.
+      </li>
+    </ul>
   </section>
 
   <section class="card" id="cai-dat">
     <h2>Hướng dẫn cài đặt</h2>
     <ol class="steps">
-      <li><b>Tải file APK</b> bằng nút phía trên (nên mở bằng Chrome hoặc trình duyệt của máy).</li>
+      <li><b>Tải file APK</b> bằng nút phía trên (nên mở bằng Chrome hoặc trình duyệt của máy; nếu tải trực tiếp chậm hãy dùng nút Google Drive).</li>
       <li>Mở file vừa tải, nếu máy hỏi thì <b>cho phép cài ứng dụng từ nguồn này</b>.</li>
       <li>Mở HyperFlow, làm theo thẻ <b>Kiểm tra thiết lập</b>: cấp quyền Thông báo, bật <b>Live Updates</b> và quyền đọc thông báo.</li>
       <li>Trên HyperOS: bật <b>Tự khởi chạy</b>, chọn <b>Pin → Không hạn chế</b>, rồi vào Đa nhiệm nhấn giữ thẻ HyperFlow → <b>Khóa</b> để đảo luôn hiện nhanh.</li>
     </ol>
-    <p class="hint" style="margin-top:12px">Yêu cầu Android 15–17. Hiển thị trên Hyper Island cần Android 16 trở lên.</p>
   </section>
 
   <section class="card" id="ho-tro">
     <h2>Báo lỗi &amp; Góp ý tính năng</h2>
-    <p class="hint">Gửi báo lỗi qua GitHub Issues hoặc gửi email trực tiếp tới <b>dd552xx3@gmail.com</b>.</p>
+    <p class="hint">Gửi báo lỗi qua GitHub Issues (có sẵn mẫu thông số máy trong app) hoặc email trực tiếp tới <b>dd552xx3@gmail.com</b>.</p>
     <div class="row">
       <a class="btn" href="https://github.com/dvt05/hyperflow-releases/issues/new" rel="noopener">Mở GitHub Issues</a>
       <button class="btn" type="button" id="copyMail">Chép email</button>
@@ -195,7 +350,7 @@
   </section>
 
   <footer>
-    © HyperFlow · <a href="https://github.com/dvt05/hyperflow-releases/releases" rel="noopener">Tất cả phiên bản</a>
+    © HyperFlow · <a href="https://github.com/dvt05/hyperflow-releases/releases" rel="noopener">Tất cả phiên bản</a> · <a href="https://github.com/dvt05/hyperflow-releases/issues" rel="noopener">Danh sách báo lỗi</a>
   </footer>
 </div>
 
@@ -239,7 +394,7 @@
     if (apk && /^https:\/\/github\.com\//.test(apk.browser_download_url || "")) {
       document.getElementById("dl").href = apk.browser_download_url;
       var mb = apk.size ? (apk.size / 1048576).toFixed(2) + " MB" : "";
-      document.getElementById("dlsub").textContent = tag + (mb ? " · " + mb : "") + " · Miễn phí";
+      document.getElementById("dlsub").textContent = tag + (mb ? " · " + mb : "") + " · Miễn phí · Không quảng cáo";
     }
   }).catch(function () {
     document.getElementById("ver").textContent = "Xem bản mới nhất trên trang Releases";
