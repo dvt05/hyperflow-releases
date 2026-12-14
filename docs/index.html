@@ -68,6 +68,24 @@
     border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px;
   }
 
+  .ota-banner {
+    display: flex; align-items: flex-start; gap: 11px;
+    margin: 14px 0 4px; padding: 12px 14px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.11), rgba(16, 185, 129, 0.08));
+    border: 1px solid rgba(56, 189, 248, 0.34);
+    font-size: 13.5px; color: var(--body); line-height: 1.42;
+  }
+  .ota-banner .ota-ic {
+    width: 32px; height: 32px; border-radius: 10px; flex: none;
+    display: grid; place-items: center;
+    background: rgba(56, 189, 248, 0.16); color: var(--sky);
+    margin-top: 1px;
+  }
+  .ota-banner .ota-ic svg { width: 18px; height: 18px; }
+  .ota-banner b { display: block; color: var(--text); font-size: 14.2px; margin-bottom: 2px; }
+  .ota-banner .ota-path { color: var(--sky); font-weight: 600; }
+
   .btn {
     display: flex; align-items: center; justify-content: center; gap: 10px;
     width: 100%; min-height: 56px; padding: 14px 18px; margin-top: 10px;
@@ -193,6 +211,16 @@
     </p>
     <span class="ver" id="ver">Đang kiểm tra phiên bản mới nhất…</span>
   </header>
+
+  <div class="ota-banner" role="note">
+    <span class="ota-ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+    </span>
+    <div>
+      <b>Cập nhật phần mềm ngay trong app (OTA)</b>
+      Chỉ cần tải cài 1 lần. Các bản sau vào <span class="ota-path">HyperFlow → Tổng quan → Cập nhật OTA</span> để kiểm tra &amp; lên bản mới ngay, không cần tìm lại link.
+    </div>
+  </div>
 
   <a class="btn primary" id="dl" href="https://github.com/dvt05/hyperflow-releases/releases/latest" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
