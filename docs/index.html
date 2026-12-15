@@ -68,6 +68,33 @@
     border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px;
   }
 
+  .beta-banner {
+    display: flex; align-items: flex-start; gap: 11px;
+    margin: 14px 0 4px; padding: 13px 14px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.14), rgba(245, 158, 11, 0.06));
+    border: 1px solid rgba(251, 191, 36, 0.45);
+    font-size: 13.5px; color: var(--body); line-height: 1.45;
+  }
+  .beta-banner .beta-ic {
+    width: 32px; height: 32px; border-radius: 10px; flex: none;
+    display: grid; place-items: center;
+    background: rgba(251, 191, 36, 0.18); color: var(--warn);
+    margin-top: 1px;
+  }
+  .beta-banner .beta-ic svg { width: 18px; height: 18px; }
+  .beta-banner b { display: block; color: var(--warn); font-size: 14.3px; margin-bottom: 3px; }
+  .beta-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
+  .beta-link {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px;
+    background: rgba(251, 191, 36, 0.18); border: 1px solid rgba(251, 191, 36, 0.48);
+    color: #FDE68A; font-size: 12.8px; font-weight: 600; text-decoration: none;
+  }
+  .beta-link.alt {
+    background: rgba(255, 255, 255, 0.06); border-color: var(--border); color: var(--text);
+  }
+
   .ota-banner {
     display: flex; align-items: flex-start; gap: 11px;
     margin: 14px 0 4px; padding: 12px 14px;
@@ -211,6 +238,20 @@
     </p>
     <span class="ver" id="ver">Đang kiểm tra phiên bản mới nhất…</span>
   </header>
+
+  <div class="beta-banner" role="note">
+    <span class="beta-ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    </span>
+    <div>
+      <b>Ứng dụng vẫn đang trong giai đoạn phát triển</b>
+      HyperFlow đang được hoàn thiện liên tục nên khó tránh khỏi lỗi phát sinh trên một số dòng máy hoặc phiên bản ROM. Rất mong bạn gửi báo lỗi qua cổng hoặc góp ý tính năng mới để mình sớm khắc phục và nâng cấp tốt hơn!
+      <div class="beta-actions">
+        <a class="beta-link" href="https://github.com/dvt05/hyperflow-releases/issues/new" rel="noopener">Gửi báo lỗi / Góp ý →</a>
+        <a class="beta-link alt" href="#ho-tro">Email hỗ trợ</a>
+      </div>
+    </div>
+  </div>
 
   <div class="ota-banner" role="note">
     <span class="ota-ic" aria-hidden="true">
