@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
-<title>HyperFlow — Dynamic Island &amp; Live Updates cho Android 16–17</title>
-<meta name="description" content="HyperFlow mang trải nghiệm Dynamic Island tiện lợi lên Android 16–17 (tối ưu cho Xiaomi HyperOS 3/4). Siêu nhẹ ~1.4 MB, miễn phí, không quảng cáo, không Root/Shizuku, an toàn app Ngân hàng &amp; VNeID.">
-<meta property="og:title" content="HyperFlow — Dynamic Island cho Android 16–17">
-<meta property="og:description" content="Siêu nhẹ ~1.4 MB · Tắt màn hình tự dừng không hao pin · Không Root/Shizuku · An toàn app Ngân hàng &amp; VNeID">
+<title>HyperFlow — Hyper Island cho Xiaomi HyperOS 3 / 4 (Android 16–17)</title>
+<meta name="description" content="HyperFlow mang trải nghiệm Hyper Island chuẩn Live Updates lên Xiaomi / Redmi / POCO chạy HyperOS 3 / 4 (Android 16–17). Các hãng Android khác chưa được test. Nhẹ ~1.9 MB, miễn phí, không quảng cáo, an toàn Ngân hàng &amp; VNeID.">
+<meta property="og:title" content="HyperFlow — Hyper Island cho Xiaomi HyperOS 3 / 4">
+<meta property="og:description" content="Chỉ tối ưu cho Xiaomi HyperOS 3/4 (Android 16–17) · Nhẹ ~1.9 MB · Không Root/Shizuku · An toàn app Ngân hàng &amp; VNeID">
 <meta property="og:type" content="website">
 <style>
   :root {
@@ -48,7 +48,7 @@
 
   header { text-align: center; padding: 18px 0 8px; }
   .pill {
-    width: 176px; height: 44px; margin: 0 auto 18px;
+    width: 192px; height: 44px; margin: 0 auto 18px;
     background: #000; border: 1px solid var(--border); border-radius: 999px;
     display: flex; align-items: center; justify-content: space-between; padding: 0 8px;
     box-shadow: 0 0 0 1px #000, 0 10px 40px rgba(16, 185, 129, 0.22);
@@ -58,7 +58,7 @@
     background: radial-gradient(circle at 35% 35%, var(--accent-2), var(--accent));
     display: grid; place-items: center;
   }
-  .pill .chip { font-weight: 700; font-size: 13.5px; color: var(--accent-2); padding-right: 6px; }
+  .pill .chip { font-weight: 700; font-size: 13px; color: var(--accent-2); padding-right: 6px; }
   h1 { font-size: 31px; margin: 0; letter-spacing: -0.02em; }
   .tagline { color: var(--body); margin: 8px 0 0; font-size: 15px; }
   .tagline b { color: var(--text); }
@@ -68,27 +68,45 @@
     border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px;
   }
 
-  .beta-banner {
+  .xiaomi-banner {
     display: flex; align-items: flex-start; gap: 11px;
     margin: 14px 0 4px; padding: 13px 14px;
     border-radius: 15px;
-    background: linear-gradient(135deg, rgba(251, 191, 36, 0.14), rgba(245, 158, 11, 0.06));
-    border: 1px solid rgba(251, 191, 36, 0.45);
-    font-size: 13.5px; color: var(--body); line-height: 1.45;
+    background: linear-gradient(135deg, rgba(251, 146, 60, 0.16), rgba(251, 191, 36, 0.08));
+    border: 1px solid rgba(251, 146, 60, 0.52);
+    font-size: 13.5px; color: var(--body); line-height: 1.46;
+  }
+  .xiaomi-banner .xm-ic {
+    width: 32px; height: 32px; border-radius: 10px; flex: none;
+    display: grid; place-items: center;
+    background: rgba(251, 146, 60, 0.20); color: #FDBA74;
+    margin-top: 1px;
+  }
+  .xiaomi-banner .xm-ic svg { width: 18px; height: 18px; }
+  .xiaomi-banner b.title { display: block; color: #FDBA74; font-size: 14.4px; margin-bottom: 3px; }
+  .xiaomi-banner strong { color: var(--text); }
+
+  .beta-banner {
+    display: flex; align-items: flex-start; gap: 11px;
+    margin: 10px 0 4px; padding: 12px 14px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.11), rgba(245, 158, 11, 0.05));
+    border: 1px solid rgba(251, 191, 36, 0.36);
+    font-size: 13.4px; color: var(--body); line-height: 1.45;
   }
   .beta-banner .beta-ic {
     width: 32px; height: 32px; border-radius: 10px; flex: none;
     display: grid; place-items: center;
-    background: rgba(251, 191, 36, 0.18); color: var(--warn);
+    background: rgba(251, 191, 36, 0.16); color: var(--warn);
     margin-top: 1px;
   }
   .beta-banner .beta-ic svg { width: 18px; height: 18px; }
-  .beta-banner b { display: block; color: var(--warn); font-size: 14.3px; margin-bottom: 3px; }
+  .beta-banner b { display: block; color: var(--warn); font-size: 14.1px; margin-bottom: 3px; }
   .beta-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
   .beta-link {
     display: inline-flex; align-items: center; gap: 5px;
     padding: 6px 11px; border-radius: 999px;
-    background: rgba(251, 191, 36, 0.18); border: 1px solid rgba(251, 191, 36, 0.48);
+    background: rgba(251, 191, 36, 0.16); border: 1px solid rgba(251, 191, 36, 0.44);
     color: #FDE68A; font-size: 12.8px; font-weight: 600; text-decoration: none;
   }
   .beta-link.alt {
@@ -97,7 +115,7 @@
 
   .ota-banner {
     display: flex; align-items: flex-start; gap: 11px;
-    margin: 14px 0 4px; padding: 12px 14px;
+    margin: 10px 0 4px; padding: 12px 14px;
     border-radius: 15px;
     background: linear-gradient(135deg, rgba(56, 189, 248, 0.11), rgba(16, 185, 129, 0.08));
     border: 1px solid rgba(56, 189, 248, 0.34);
@@ -182,11 +200,11 @@
     background: var(--card-2); border: 1px solid var(--border);
   }
   .compat-list li.highlight {
-    background: rgba(251, 191, 36, 0.08);
-    border-color: rgba(251, 191, 36, 0.35);
+    background: rgba(251, 146, 60, 0.10);
+    border-color: rgba(251, 146, 60, 0.42);
   }
   .compat-list b { color: var(--text); }
-  .compat-list li.highlight b { color: var(--warn); }
+  .compat-list li.highlight b { color: #FDBA74; }
 
   ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
   ol.steps li { position: relative; padding: 0 0 14px 40px; color: var(--body); font-size: 14.5px; }
@@ -229,15 +247,25 @@
       <span class="dot">
         <svg viewBox="0 0 24 24" width="16" height="16" fill="#04130D"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>
       </span>
-      <span class="chip">Android 16–17</span>
+      <span class="chip">Xiaomi HyperOS</span>
     </div>
     <h1>HyperFlow</h1>
     <p class="tagline">
-      Trải nghiệm Dynamic Island &amp; Live Updates cho <b>Android 16 – 17</b>
-      <span class="tagline-sub">Tối ưu nhất cho Xiaomi HyperOS 3 / 4 · Miễn phí · Không quảng cáo</span>
+      Trải nghiệm Hyper Island &amp; Live Updates cho <b>Xiaomi HyperOS 3 / 4</b>
+      <span class="tagline-sub">Android 16 – 17 · Miễn phí · Không quảng cáo · 100% An toàn Ngân hàng</span>
     </p>
     <span class="ver" id="ver">Đang kiểm tra phiên bản mới nhất…</span>
   </header>
+
+  <div class="xiaomi-banner" role="note">
+    <span class="xm-ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+    </span>
+    <div>
+      <b class="title">Lưu ý tương thích: Chỉ tối ưu cho Xiaomi</b>
+      HyperFlow hiện <strong>chỉ được tối ưu và kiểm thử cho máy Xiaomi / Redmi / POCO</strong> chạy <strong>HyperOS 3 / 4 (Android 16 – 17)</strong>. Các máy <strong>Android hãng khác hiện chưa được test</strong> — có thể không hiển thị thành đảo hoặc thiếu hiệu ứng.
+    </div>
+  </div>
 
   <div class="beta-banner" role="note">
     <span class="beta-ic" aria-hidden="true">
@@ -245,7 +273,7 @@
     </span>
     <div>
       <b>Ứng dụng vẫn đang trong giai đoạn phát triển</b>
-      HyperFlow đang được hoàn thiện liên tục nên khó tránh khỏi lỗi phát sinh trên một số dòng máy hoặc phiên bản ROM. Rất mong bạn gửi báo lỗi qua cổng hoặc góp ý tính năng mới để mình sớm khắc phục và nâng cấp tốt hơn!
+      HyperFlow được cập nhật thường xuyên nên vẫn có thể phát sinh lỗi trên một số bản ROM. Bạn có thể bấm <b>Báo lỗi / Góp ý</b> ngay trong app hoặc gửi qua GitHub để mình sớm khắc phục nhé!
       <div class="beta-actions">
         <a class="beta-link" href="https://github.com/dvt05/hyperflow-releases/issues/new" rel="noopener">Gửi báo lỗi / Góp ý →</a>
         <a class="beta-link alt" href="#ho-tro">Email hỗ trợ</a>
@@ -265,7 +293,7 @@
 
   <a class="btn primary" id="dl" href="https://github.com/dvt05/hyperflow-releases/releases/latest" rel="noopener">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-    <span class="label">Tải APK mới nhất<span class="sub" id="dlsub">Siêu nhẹ ~1.4 MB · Miễn phí · Không quảng cáo</span></span>
+    <span class="label">Tải APK mới nhất<span class="sub" id="dlsub">Nhẹ ~1.9 MB · Miễn phí · Không quảng cáo</span></span>
   </a>
 
   <a class="btn" id="dlDrive" href="https://drive.google.com/drive/folders/1UDb7kH2zJdxRANDeg8jzpiF_ZkdNy26R" target="_blank" rel="noopener">
@@ -296,7 +324,7 @@
 
   <section class="card" id="tinh-nang">
     <h2>Tính năng nổi bật</h2>
-    <p class="card-lead">Biến thanh trạng thái thành đảo động tiện dụng như Dynamic Island — hoạt động bằng API <b>Live Updates</b> gốc của Android 16–17.</p>
+    <p class="card-lead">Biến thanh trạng thái Xiaomi HyperOS 3 / 4 thành đảo động tiện dụng như Dynamic Island — hoạt động bằng API <b>Live Updates</b> gốc của Android 16–17.</p>
     <ul class="feat-list">
       <li>
         <span class="feat-ic sky" aria-hidden="true">
@@ -331,7 +359,7 @@
         </span>
         <div class="feat-body">
           <b>Tin nhắn trả lời nhanh &amp; Cuộc gọi VoIP</b>
-          Đọc và bấm <b>Trả lời</b> tin Zalo, Messenger, Telegram ngay trên đảo; điều khiển Loa / Mic khi gọi VoIP.
+          Đọc và bấm <b>Trả lời</b> tin Zalo, Messenger, Telegram ngay trên đảo; hiện sóng âm &amp; điều khiển Loa / Mic khi gọi VoIP.
         </div>
       </li>
       <li>
@@ -349,7 +377,7 @@
         </span>
         <div class="feat-body">
           <b>Sạc nhanh, Thông số, Tải tệp, Tai nghe &amp; Quay màn hình</b>
-          Xem Pin %, Công suất (W), Nhiệt độ (°C), RAM, Thời tiết, tiến độ tải app, pin tai nghe Bluetooth và còn rất nhiều tùy chỉnh sâu bên trong app.
+          Xem Pin %, Công suất (W), Nhiệt độ (°C), RAM, Thời tiết, tiến độ tải app, pin tai nghe Bluetooth và quay màn hình HEVC 60/90/120fps ngay trên đảo.
         </div>
       </li>
     </ul>
@@ -358,7 +386,7 @@
   <section class="card" id="hieu-nang">
     <h2>Siêu nhẹ &amp; Tiết kiệm pin thông minh</h2>
     <div class="metric-strip">
-      <div class="metric"><strong>~1.4 MB</strong><span>Native Java thuần</span></div>
+      <div class="metric"><strong>~1.9 MB</strong><span>Native Java thuần</span></div>
       <div class="metric"><strong>0% nền thừa</strong><span>Tắt màn tự dừng</span></div>
       <div class="metric"><strong>Tức thì</strong><span>Mở khóa chạy lại</span></div>
     </div>
@@ -385,16 +413,13 @@
     <h2>Lưu ý tương thích &amp; Mẹo nhanh</h2>
     <ul class="compat-list">
       <li class="highlight">
-        <b>Yêu cầu Android 16 – 17 để hiện đảo:</b> Tính năng đẩy đảo động dựa trên API <b>Live Updates</b> gốc mới có từ Android 16 (tối ưu nhất cho <b>Xiaomi HyperOS 3 / 4</b>). Thiết bị chạy <b>Android 15 trở xuống</b> có thể cài app nhưng hệ thống chưa hỗ trợ hiển thị thành đảo/chip.
+        <b>Chỉ tối ưu cho Xiaomi (HyperOS 3 / 4 · Android 16–17):</b> HyperFlow được thiết kế và kiểm thử dành riêng cho <b>Xiaomi / Redmi / POCO</b> chạy <b>HyperOS 3 / 4</b> (dùng API <b>Live Updates</b> gốc từ Android 16). Thiết bị chạy <b>Android 15 trở xuống</b> chưa hỗ trợ hiển thị thành đảo/chip. <b>Các hãng Android khác (Samsung, OPPO, vivo, Realme, Pixel…) hiện chưa được test</b>, nên nếu cài thử có thể không lên đảo hoặc hoạt động chưa ổn định.
       </li>
       <li>
         <b>Muốn hiện đảo trên màn hình khóa:</b> Mặc định HyperFlow bật <i>Ẩn thông báo trên màn hình khóa</i> để bảo mật. Nếu muốn đảo vẫn hiện/bung khi khóa máy, vào <b>Tổng quan → Cài đặt chung → Tắt "Ẩn thông báo trên màn hình khóa"</b>.
       </li>
       <li>
         <b>Đảo Thông số bật liên tục ở đâu?</b> Vào tab <b>Tổng quan → Đảo của bạn → chạm thẻ "Thông số"</b> để bật/tắt công tắc <i>Đảo Thông số máy (luôn hiện)</i>.
-      </li>
-      <li>
-        <b>Máy Samsung (One UI 8 / Android 16+):</b> Samsung mặc định khóa danh sách trắng cho Now Bar. Cần bật <b>Live notifications for all apps</b> trong <i>Tùy chọn nhà phát triển</i>, bật HyperFlow trong <i>Now bar → Thông báo trực tiếp</i>, đồng thời tắt <i>Ẩn màn hình khóa</i> và chọn độ rộng <b>1 thông số</b> ở tab <i>Studio</i>.
       </li>
     </ul>
   </section>
@@ -411,7 +436,7 @@
 
   <section class="card" id="ho-tro">
     <h2>Báo lỗi &amp; Góp ý tính năng</h2>
-    <p class="hint">Gửi báo lỗi qua GitHub Issues (có sẵn mẫu thông số máy trong app) hoặc email trực tiếp tới <b>dd552xx3@gmail.com</b>.</p>
+    <p class="hint">Từ bản 2.19.0 bạn có thể bấm <b>Báo lỗi / Góp ý → Gửi thẳng báo lỗi</b> ngay trong app, mở GitHub Issues hoặc gửi email tới <b>dd552xx3@gmail.com</b>.</p>
     <div class="row">
       <a class="btn" href="https://github.com/dvt05/hyperflow-releases/issues/new" rel="noopener">Mở GitHub Issues</a>
       <button class="btn" type="button" id="copyMail">Chép email</button>
