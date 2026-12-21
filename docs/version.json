@@ -1,0 +1,12 @@
+{
+  "package": "com.vibecode.hyperflow",
+  "versionCode": 125,
+  "versionName": "2.19.0",
+  "title": "HyperFlow v2.19.0",
+  "changelog": "- Giảm tình trạng đảo bị kẹt khi thông báo gốc biến mất. HyperFlow tự kết nối lại khi dịch vụ đọc thông báo bị gián đoạn.\n- Trung tâm chẩn đoán giúp kiểm tra, sửa lỗi một chạm và mở báo cáo điền sẵn (tự chọn có đính kèm chẩn đoán hay không).\n- Studio tối ưu nhịp chuyển động xem trước, bỏ qua ảnh động không dùng lúc khởi động và giảm quét lại thông báo.\n- Thêm hướng dẫn cấp quyền trên HyperOS và sao lưu, khôi phục cài đặt có bước xem trước.\n- Kiểm tra phiên bản mới theo versionCode; bảng quy tắc cập nhật có chữ ký Ed25519 và cơ chế tắt khẩn cấp (tự động cập nhật mặc định tắt).\n- Thêm nút Gửi thẳng báo lỗi trên màn xem trước (chỉ gửi phần chữ, không kèm ảnh). Mục 5 Hướng dẫn giải thích rõ kết nối mạng và Thời tiết.",
+  "publishedAt": "2026-12-21",
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.19.0",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.19.0/HyperFlow-v2.19.0.apk",
+  "apkFileName": "HyperFlow-v2.19.0.apk",
+  "apkSizeBytes": 2038209
+}
