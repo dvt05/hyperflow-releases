@@ -1,12 +1,12 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 125,
-  "versionName": "2.19.0",
-  "title": "HyperFlow v2.19.0",
-  "changelog": "- Giảm tình trạng đảo bị kẹt khi thông báo gốc biến mất. HyperFlow tự kết nối lại khi dịch vụ đọc thông báo bị gián đoạn.\n- Trung tâm chẩn đoán giúp kiểm tra, sửa lỗi một chạm và mở báo cáo điền sẵn (tự chọn có đính kèm chẩn đoán hay không).\n- Studio tối ưu nhịp chuyển động xem trước, bỏ qua ảnh động không dùng lúc khởi động và giảm quét lại thông báo.\n- Thêm hướng dẫn cấp quyền trên HyperOS và sao lưu, khôi phục cài đặt có bước xem trước.\n- Kiểm tra phiên bản mới theo versionCode; bảng quy tắc cập nhật có chữ ký Ed25519 và cơ chế tắt khẩn cấp (tự động cập nhật mặc định tắt).\n- Thêm nút Gửi thẳng báo lỗi trên màn xem trước (chỉ gửi phần chữ, không kèm ảnh). Mục 5 Hướng dẫn giải thích rõ kết nối mạng và Thời tiết.",
-  "publishedAt": "2026-12-21",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.19.0",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.19.0/HyperFlow-v2.19.0.apk",
-  "apkFileName": "HyperFlow-v2.19.0.apk",
-  "apkSizeBytes": 2038209
+  "versionCode": 126,
+  "versionName": "2.19.1",
+  "title": "HyperFlow v2.19.1",
+  "changelog": "- Quay màn hình: Thêm tùy chọn Giữ Đảo Thông số khi đang quay (mặc định tắt), đồng bộ tên tệp MediaStore, sửa hộp thoại khôi phục lặp, tự hiện lại nút khi mở khóa nhanh HyperOS và dừng bộ mã hóa an toàn hơn.\n- Đảo Cuộc gọi: Khi nhận diện cuộc gọi đi đang đổ chuông (Zalo, Messenger...), đảo chờ đến lúc bắt máy mới đếm từ 00:00 và giữ mốc thời gian khi kết nối lại.\n- Bảo vệ ngân hàng & OTP: Bổ sung bộ lọc số tài khoản bị che (***, xxx) và ký hiệu ₫, vnđ; sửa nhận diện SmartOTP, giảm báo nhầm biến động số dư và chặn OTP giả trong nội dung chuyển khoản ND:.\n- Đặt xe & Giao hàng: Khôi phục mã PIN tiếng Anh, giữ thời gian dự kiến và khoảng cách khi có biển số, hỗ trợ giờ đơn, bổ sung 6 hãng giao hàng Việt Nam và sửa nhãn tiếng Việt bị cắt chữ.\n- Đảo Tin nhắn & Ổn định nền: Sửa bỏ sót tin liên tiếp khi bật Ẩn thông báo gốc, dọn rò rỉ bộ nhớ, ngăn lặp kiểm tra mở ứng dụng chat, dọn Demo, bảo vệ khởi động dịch vụ nền Android 15/16 và giữ ảnh báo lỗi cho Email.\n- Thời tiết & Bảo mật mạng: Hoãn tự cập nhật khi bật Tiết kiệm pin hoặc mạng tính phí (làm mới và tìm thành phố thủ công vẫn chạy), giới hạn 18 giây và tắt chuyển hướng HTTP.",
+  "publishedAt": "2026-12-22",
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.19.1",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.19.1/HyperFlow-v2.19.1.apk",
+  "apkFileName": "HyperFlow-v2.19.1.apk",
+  "apkSizeBytes": 2050497
 }
