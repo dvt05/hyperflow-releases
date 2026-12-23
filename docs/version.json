@@ -1,12 +1,12 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 127,
-  "versionName": "2.19.2",
-  "title": "HyperFlow v2.19.2",
-  "changelog": "- Pin và hiệu ứng 120 fps: Đảo Tai nghe Bluetooth tránh hiện lại sau khi tắt, giảm cập nhật lúc rảnh, đệm kiểm tra quyền 5 giây và quét BLE cân bằng. Tạm dừng hiệu ứng khi bị trang Cài đặt che, đồng bộ Giảm hiệu ứng và chuyển GlowTrack Android 16 sang luồng nền.\n- Ảnh bên trái đảo: Nâng độ sắc nét ảnh tĩnh (256×256 px), cắt vuông bo góc mềm 24% cho ảnh chụp đặc (giữ nền trong suốt cho sticker PNG), kéo 100% trong Studio phủ kín khung.\n- Đặt xe và Xanh SM: Đảo thu gọn ưu tiên thời gian/trạng thái đón (2p, Sắp tới, Đến đón) để không cắt biển số dài; thẻ mở rộng giữ đủ biển số; thêm câu nhận diện tài xế đang đến của Xanh SM.\n- Chạy thử Đảo Tin nhắn: Đổi văn mẫu demo Zalo, Messenger, TikTok và Telegram sang nội dung ngắn gọn, trung lập (VI/EN).\n- Giao diện, SVG và sao lưu: Sửa màn hình trống và giảm nhấp nháy khi lọc nhanh ứng dụng, giới hạn an toàn bộ đọc SVG, dùng lại khung Aurora, nhãn xem trước sao lưu đổi theo ngôn ngữ VI/EN và mở hộp thoại âm báo nhanh hơn.\n- Gọn nhẹ mã nguồn: Gỡ mã khảo sát cũ và chuỗi thừa, giữ nguyên 14 quyền Bank-Safe cùng Báo lỗi / Góp ý và Ủng hộ.",
+  "versionCode": 128,
+  "versionName": "2.19.3",
+  "title": "HyperFlow v2.19.3",
+  "changelog": "- Nhường đảo Media gốc cho HyperOS: Đảo Tin nhắn, Ẩn thông báo gốc và Đảo Tải xuống tự động bỏ qua thông báo trình phát nhạc/video (MediaStyle, CATEGORY_TRANSPORT, MediaSession) để không hiện nhầm thẻ chỉ có nút tua lùi hay làm dừng video giữa chừng. Tin nhắn chat, cuộc gọi và lượt tải tệp thật vẫn hoạt động bình thường.\n- Tối giản Studio thành 2 tầng Cơ bản & Chuyên sâu: Đầu Studio gọn với 4 mẫu nhanh và 1 công tắc Giảm hiệu ứng, đưa Icon bên trái và Đồng hồ bên phải ra danh sách chính, gom thông số kỹ thuật sâu vào 1 ngăn Tùy chỉnh chuyên sâu thu gọn mặc định và gộp 2 chỗ Xuất/Nhập về 1 thẻ Sao lưu duy nhất.\n- Giải thích rõ cài đặt liên kết trong Studio: Có thông báo xác nhận khi chọn mẫu nhanh, dòng trạng thái dưới 7 nút cơ bản khi dùng hiệu ứng nâng cao (Glitch…) hoặc hoạt ảnh riêng của Preset, giải thích rõ liên kết giữa Giảm hiệu ứng và 120fps & Kính mờ, đồng bộ song ngữ VI/EN.",
   "publishedAt": "2026-12-23",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.19.2",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.19.2/HyperFlow-v2.19.2.apk",
-  "apkFileName": "HyperFlow-v2.19.2.apk",
-  "apkSizeBytes": 2075073
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.19.3",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.19.3/HyperFlow-v2.19.3.apk",
+  "apkFileName": "HyperFlow-v2.19.3.apk",
+  "apkSizeBytes": 2079169
 }
