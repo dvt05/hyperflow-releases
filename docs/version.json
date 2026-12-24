@@ -1,12 +1,12 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 129,
-  "versionName": "2.20.0",
-  "title": "HyperFlow v2.20.0",
-  "changelog": "- Trả lời nhanh nhiều cuộc trò chuyện cùng lúc (đa ứng dụng): Giữ gọn 1 Đảo Tin nhắn với nút Trả lời (N) khi có từ 2 đoạn chat đang chờ (tối đa 8 cuộc trò chuyện từ Zalo, Messenger, Telegram, WhatsApp…). Thanh chọn người ngay trong hộp Trả lời nhanh giữ chữ nháp riêng theo từng người trong RAM, gửi xong tự chuyển mượt sang đoạn chat tiếp theo và giữ đầy đủ chế độ ẩn nội dung / bảo vệ màn hình.\n- Đảo Mã QR nhanh 1 chạm (Bank-Safe): Lưu tối đa 6 ảnh mã QR riêng tư ngay trên máy (giữ nguyên tỉ lệ ảnh gốc), ghim lên Đảo QR (Mở QR / Đổi mã / Ẩn đảo) hoặc mở thẳng từ ô Mã QR nhanh trên Trung tâm điều khiển. Chạm vào đảo bung ngay thẻ mã QR nền trắng tương phản cao, tự tăng sáng 95% (tự trả sáng khi đóng), không cần thêm quyền đặc biệt.\n- Giới thiệu tính năng mới sau khi cập nhật: Hiện hộp thoại Có gì mới đúng 1 lần khi nâng cấp từ bản cũ (có nút xem lại trong Cài đặt chung), sau đó nối tiếp gọn gàng lời nhắc Góp ý và Ủng hộ mà không hiện chồng hộp thoại.",
+  "versionCode": 130,
+  "versionName": "2.20.1",
+  "title": "HyperFlow v2.20.1",
+  "changelog": "- Thu gọn Đảo Mã QR trên HyperOS 4: Sửa lỗi Đảo QR bị kéo dài hiện nguyên tiêu đề khi bật chế độ Chỉ icon — đảo thu gọn chỉ còn biểu tượng mã QR và chữ ngắn QR gọn gàng.\n- Hướng dẫn & nút thêm nhanh ô Mã QR vào Trung tâm điều khiển: Thêm nút + Trung tâm điều khiển (1 chạm thêm ô Mã QR nhanh bằng API chuẩn của Android, không cần thêm quyền), hộp hướng dẫn 3 bước bật/tắt nhanh ngay trong thẻ Đảo Mã QR và cập nhật mục Hướng dẫn sử dụng.\n- Gồm đầy đủ tính năng v2.20.0: Trả lời nhanh nhiều cuộc trò chuyện đa ứng dụng (Zalo, Messenger, Telegram, WhatsApp…), Đảo Mã QR nhanh 1 chạm tự tăng sáng 95% và hộp thoại giới thiệu tính năng mới.",
   "publishedAt": "2026-12-24",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.20.0",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.20.0/HyperFlow-v2.20.0.apk",
-  "apkFileName": "HyperFlow-v2.20.0.apk",
-  "apkSizeBytes": 2124369
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.20.1",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.20.1/HyperFlow-v2.20.1.apk",
+  "apkFileName": "HyperFlow-v2.20.1.apk",
+  "apkSizeBytes": 2128465
 }
