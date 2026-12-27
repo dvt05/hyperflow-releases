@@ -1,12 +1,12 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 133,
-  "versionName": "2.22.0",
-  "title": "HyperFlow v2.22.0",
-  "changelog": "- Mở/thu Mã QR chảy mượt 120fps từ Đảo: Thẻ QR chảy mượt từ đúng vị trí viên thuốc Đảo xuống màn hình và rút ngược chui lại vào Đảo khi đóng hoặc vuốt đẩy lên, đệm sẵn RAM mở tức thì không nháy khung trắng.\n- Nâng cấp chuẩn gốc Android 17 / HyperOS 4: Bổ sung Kiểu thẻ Đảo chính (Tự động · Cổ điển · 3 cột · Số lớn dùng MetricStyle), nút bấm kính tối đồng bộ kèm nút ẩn chỉ icon ✕, khóa xác thực khi bật ẩn nội dung và màu ngữ nghĩa gốc.\n- Trả lời nhanh Kính lỏng 80px & tối ưu tổng thể: Thẻ nổi Trả lời nhanh làm mờ kính thật 80px, avatar chat gọn gàng giữ màu gốc từng app, tối ưu pin 120fps, ẩn sạch trên màn hình khóa và giữ nguyên 14 quyền Bank-Safe.",
-  "publishedAt": "2026-12-26",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.22.0",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.22.0/HyperFlow-v2.22.0.apk",
-  "apkFileName": "HyperFlow-v2.22.0.apk",
-  "apkSizeBytes": 2198097
+  "versionCode": 134,
+  "versionName": "2.22.1",
+  "title": "HyperFlow v2.22.1",
+  "changelog": "- Sửa lỗi Grab báo hủy nhầm khi tài xế đang đến: Đảo tiếp tục giữ đúng biển số và đếm ngược thời gian đón dự kiến khi bạn bấm mở bản đồ Grab, vuốt thông báo hoặc khi thẻ cập nhật chập chờn.\n- Mở QR & Trả lời nhanh liền khối 120Hz từ Đảo: Thiết kế lại thẻ QR và hộp Trả lời nhanh neo phía trên (tránh đụng bàn phím) theo 1 khối đen OLED ôm sát camera, chạy lò xo vật lý 120Hz hỗ trợ vuốt đẩy lên, sắc nét và đóng gọn không đứng hình.\n- Căn giữa ảnh đại diện bên phải: Lọc bóng đổ mờ giúp ảnh đại diện Messenger, Zalo, Telegram cân tâm gọn gàng mà vẫn giữ nguyên viền Liquid Glass của chủ đề HyperOS. Giữ nguyên 14 quyền Bank-Safe.",
+  "publishedAt": "2026-12-27",
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.22.1",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.22.1/HyperFlow-v2.22.1.apk",
+  "apkFileName": "HyperFlow-v2.22.1.apk",
+  "apkSizeBytes": 2202193
 }
