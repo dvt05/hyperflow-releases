@@ -1,12 +1,12 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 134,
-  "versionName": "2.22.1",
-  "title": "HyperFlow v2.22.1",
-  "changelog": "- Sửa lỗi Grab báo hủy nhầm khi tài xế đang đến: Đảo tiếp tục giữ đúng biển số và đếm ngược thời gian đón dự kiến khi bạn bấm mở bản đồ Grab, vuốt thông báo hoặc khi thẻ cập nhật chập chờn.\n- Mở QR & Trả lời nhanh liền khối 120Hz từ Đảo: Thiết kế lại thẻ QR và hộp Trả lời nhanh neo phía trên (tránh đụng bàn phím) theo 1 khối đen OLED ôm sát camera, chạy lò xo vật lý 120Hz hỗ trợ vuốt đẩy lên, sắc nét và đóng gọn không đứng hình.\n- Căn giữa ảnh đại diện bên phải: Lọc bóng đổ mờ giúp ảnh đại diện Messenger, Zalo, Telegram cân tâm gọn gàng mà vẫn giữ nguyên viền Liquid Glass của chủ đề HyperOS. Giữ nguyên 14 quyền Bank-Safe.",
-  "publishedAt": "2026-12-27",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v2.22.1",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v2.22.1/HyperFlow-v2.22.1.apk",
-  "apkFileName": "HyperFlow-v2.22.1.apk",
-  "apkSizeBytes": 2202193
+  "versionCode": 135,
+  "versionName": "3.0.0",
+  "title": "HyperFlow v3.0.0",
+  "changelog": "- Miễn phí giữ nguyên 100%: Giao diện AntiGem Living Glass với 8 chủ đề, bật Luôn hiện đảo ngay màn hình chính, hỗ trợ MetricStyle Android 17, Kính lỏng 80px và hiệu ứng bung/thu đảo 120Hz siêu mượt.\n- Ra mắt HyperFlow Pro (10 tính năng tùy chọn): Mini-App Thời tiết 120fps 24h/7 ngày & Lịch Việt Vạn Niên, Đảo nhỏ Sạc nhanh Pro & thẻ kính đen đo W/°C/V/mA + chu kỳ pin ngoại tuyến, Chỉ đường Biển báo Vector (Hầm chui/Cầu vượt/Vòng xuyến), Quy tắc Đảo cho app bất kỳ, Pomodoro, Ghi chú ghim, Hồ sơ tự động, Smart Glow VIP, Ví QR khóa từng thẻ và Studio Pro.\n- Giữ vững chuẩn 17 quyền Bank-Safe (không Trợ năng, không Camera, không GPS chính xác). Cài đè trực tiếp giữ nguyên dữ liệu.",
+  "publishedAt": "2026-12-31",
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.0.0",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.0.0/HyperFlow-v3.0.0.apk",
+  "apkFileName": "HyperFlow-v3.0.0.apk",
+  "apkSizeBytes": 2858400
 }
