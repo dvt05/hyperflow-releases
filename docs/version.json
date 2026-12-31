@@ -1,12 +1,12 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 135,
-  "versionName": "3.0.0",
-  "title": "HyperFlow v3.0.0",
-  "changelog": "- Miễn phí giữ nguyên 100%: Giao diện AntiGem Living Glass với 8 chủ đề, bật Luôn hiện đảo ngay màn hình chính, hỗ trợ MetricStyle Android 17, Kính lỏng 80px và hiệu ứng bung/thu đảo 120Hz siêu mượt.\n- Ra mắt HyperFlow Pro (10 tính năng tùy chọn): Mini-App Thời tiết 120fps 24h/7 ngày & Lịch Việt Vạn Niên, Đảo nhỏ Sạc nhanh Pro & thẻ kính đen đo W/°C/V/mA + chu kỳ pin ngoại tuyến, Chỉ đường Biển báo Vector (Hầm chui/Cầu vượt/Vòng xuyến), Quy tắc Đảo cho app bất kỳ, Pomodoro, Ghi chú ghim, Hồ sơ tự động, Smart Glow VIP, Ví QR khóa từng thẻ và Studio Pro.\n- Giữ vững chuẩn 17 quyền Bank-Safe (không Trợ năng, không Camera, không GPS chính xác). Cài đè trực tiếp giữ nguyên dữ liệu.",
+  "versionCode": 136,
+  "versionName": "3.0.1",
+  "title": "HyperFlow v3.0.1",
+  "changelog": "- Kính lỏng Living Liquid Glass 120Hz trên cả 5 thẻ nổi: Trả lời nhanh đổi màu theo Zalo/Messenger/Telegram/TikTok kèm xung \"✓ Đã gửi\", thẻ QR nghiêng 3D + ánh quét, Ghi chú ghim, Sạc nhanh Pro và Thời tiết 120fps ôm gọn nội dung, sáng rõ hơn và giữ mượt khi thu về đảo.\n- Gia cố Trả lời nhanh, Chỉ đường, Sạc Pro & Thời tiết: Khóa chặt định danh hội thoại tránh gửi/xóa nhầm, xung \"✓ Đã gửi\" an toàn trên Android 15/16 không bị cướp đảo, không tự mất Đảo Chỉ đường khi ẩn thông báo Google Maps, bảo toàn lịch sử 30 phiên Sạc và dự báo Thời tiết 24h/7 ngày chuẩn thành phố + ngày thực.\n- Gia cố bản quyền Pro & Ghi chú màn khóa: An toàn hộp thoại Pro Paywall/QR phóng to, bền vững bộ nhớ bản quyền cục bộ, Ghi chú ghim tự ẩn chuẩn trên màn khóa. Giữ nguyên 17 quyền Bank-Safe, cài đè trực tiếp giữ nguyên dữ liệu.",
   "publishedAt": "2026-12-31",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.0.0",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.0.0/HyperFlow-v3.0.0.apk",
-  "apkFileName": "HyperFlow-v3.0.0.apk",
-  "apkSizeBytes": 2858400
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.0.1",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.0.1/HyperFlow-v3.0.1.apk",
+  "apkFileName": "HyperFlow-v3.0.1.apk",
+  "apkSizeBytes": 2899360
 }
