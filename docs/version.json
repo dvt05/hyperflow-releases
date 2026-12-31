@@ -1,12 +1,12 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 137,
-  "versionName": "3.0.2",
-  "title": "HyperFlow v3.0.2",
-  "changelog": "- Hướng dẫn 3 phần cho 10 tính năng Pro: Chạm nút sách trên từng thẻ Pro Hub để xem cách dùng, điểm nổi bật & an toàn trước và sau khi mua, mở thẳng gói nâng cấp hoặc nhập mã kích hoạt.\n- 3 lối vào Thời tiết trực quan: Thêm thẻ kính lỏng thu gọn Thời tiết trên Đảo ngay ngoài Tổng quan, đưa Thời tiết lên đầu mục Thông số và bổ sung bật/tắt, đổi tỉnh/TP, làm mới trực tiếp trong bảng Thời tiết & Lịch Việt.\n- Hoàn thiện khoảng cách thẻ, xoay mượt nút cập nhật và báo lỗi rõ khi mất mạng. Giữ nguyên 17 quyền Bank-Safe, cài đè trực tiếp giữ nguyên dữ liệu và Pro.",
+  "versionCode": 138,
+  "versionName": "3.1.0",
+  "title": "HyperFlow v3.1.0",
+  "changelog": "- Mèo Mochi 3D (Bản thử nghiệm miễn phí): Thêm thẻ kính nổi 120Hz và Widget màn hình chính 4×2 / 2×2 trong suốt phản hồi theo vuốt ve, cho ăn, chơi đùa cùng pin, sạc nhanh, nhiệt độ, thời tiết và giờ khuya (0 quảng cáo, 0 quyền mới).\n- Lõi kính nổi 120Hz tự nghỉ 0Hz & rung vuốt đóng: 3 phong cách kính nổi (Pha lê · Khói sâu · Cực quang), 3 độ nảy lò xo và 3 bộ phối sẵn trong Studio Pro, tự nghỉ 0Hz tiết kiệm pin khi đứng yên và rung nhẹ 1 nhịp khi vuốt đóng đảo.\n- HUD Chỉ đường 3D OLED & chống trùng Google Maps: Sửa nhận diện Google Maps tiếng Việt, tự chống trùng Live Updates gốc kèm nút HUD 3D ngay trên đảo và lối tắt tắt Đảo gốc Google Maps, giao diện HUD 3D OLED tối giản dễ nhìn. Giữ nguyên 17 quyền Bank-Safe, cài đè trực tiếp giữ nguyên dữ liệu và Pro.",
   "publishedAt": "2027-01-01",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.0.2",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.0.2/HyperFlow-v3.0.2.apk",
-  "apkFileName": "HyperFlow-v3.0.2.apk",
-  "apkSizeBytes": 2936224
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.1.0",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.1.0/HyperFlow-v3.1.0.apk",
+  "apkFileName": "HyperFlow-v3.1.0.apk",
+  "apkSizeBytes": 3137870
 }
