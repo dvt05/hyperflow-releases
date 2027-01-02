@@ -1,13 +1,13 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 140,
-  "versionName": "3.3.0",
-  "title": "HyperFlow v3.3.0",
-  "changelog": "- 9 HyperCard Kính lỏng chuẩn HyperIsland & Thẻ Giao hàng · Di chuyển mới: Cả 9 thẻ ôm sát cụm camera với kính mờ GPU thật, viền sáng chéo và ánh sáng màu từ đáy. Thêm thẻ thứ 9 Giao hàng & Di chuyển đổi nhiều đơn trong RAM, lộ trình 120Hz 4 mốc, chép 1 chạm biển số/PIN/mã đơn, nút phụ Thẻ nhanh cho Pro và 4 kịch bản xem thử miễn phí.\n- Chuyển động thích ứng & Kính lỏng toàn app: Gỡ giới hạn khung hình cứng, kích hoạt ARR thích ứng, 3 chế độ Studio (Êm dịu · Nhanh nhạy · Tối giản), đồng bộ kính lỏng 10 bảng phụ và trợ năng Giảm hiệu ứng/Tiết kiệm pin.\n- HyperPet 2.0 & Đảo Tỉ số thể thao Pro: 13 thú cưng 3D lông mềm có ảnh nhắm mắt ngủ, lớn dần 4 cấp, đổi tên & trò chuyện ngoại tuyến; thêm Đảo Tỉ số thể thao Pro (9 giải ESPN + thông báo trực tiếp). Giữ nguyên 18 quyền Bank-Safe, cài đè giữ nguyên dữ liệu & Pro.",
-  "publishedAt": "2027-01-02",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.3.0",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.3.0/HyperFlow-v3.3.0.apk",
-  "apkFileName": "HyperFlow-v3.3.0.apk",
-  "apkSizeBytes": 3446217,
-  "apkSha256": "204f81bf892ffb9fbfddc800949f93eeeb2405544227cc181ffd06815ef7adc8"
+  "versionCode": 139,
+  "versionName": "3.2.0",
+  "title": "HyperFlow v3.2.0",
+  "changelog": "- 13 Thú cưng 3D Pro & biểu cảm khuôn mặt 120Hz: Đưa bộ sưu tập 13 nhân vật (HyperPet, Husky Bão, Capybara Quýt, Shiba Bơ, Gấu Trúc Mây…) vào nút Pro ★ (miễn phí xem & chạm thử đủ 13 con; lưu nhân vật & Widget 4×2/2×2 trong suốt thuộc Pro) với biểu cảm chớp mắt, cười híp ^ ^, nhai ăn, mắt sao, lim dim Zzz và tự nghỉ 0Hz.\n- Báo bản mới tự động & Cập nhật OTA trong app: Kiểm tra SHA-256 + chữ ký chủ sở hữu trước khi gửi sang trình cài đặt Android (18 quyền Bank-Safe, thêm duy nhất REQUEST_INSTALL_PACKAGES, giữ 0 Trợ năng/Overlay/Shizuku).\n- Gọn giao diện & tối ưu RAM: Gỡ Preset thừa ở Studio, Thời tiết trùng ở Thông số, làm mới nút Pro ★ & Pro Hub 2 thẻ nổi bật, thu hồi ~10–12 MB cache Bitmap khi ẩn app. Cài đè trực tiếp giữ nguyên dữ liệu & Pro.",
+  "publishedAt": "2027-01-01",
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.2.0",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.2.0/HyperFlow-v3.2.0.apk",
+  "apkFileName": "HyperFlow-v3.2.0.apk",
+  "apkSizeBytes": 3380566,
+  "apkSha256": "bb317c00ceae704a62762676df3a432473f8409b79105c9d026e34c6355246c0"
 }
