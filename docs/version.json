@@ -1,13 +1,13 @@
 {
   "package": "com.vibecode.hyperflow",
-  "versionCode": 139,
-  "versionName": "3.2.0",
-  "title": "HyperFlow v3.2.0",
-  "changelog": "- 13 Thú cưng 3D Pro & biểu cảm khuôn mặt 120Hz: Đưa bộ sưu tập 13 nhân vật (HyperPet, Husky Bão, Capybara Quýt, Shiba Bơ, Gấu Trúc Mây…) vào nút Pro ★ (miễn phí xem & chạm thử đủ 13 con; lưu nhân vật & Widget 4×2/2×2 trong suốt thuộc Pro) với biểu cảm chớp mắt, cười híp ^ ^, nhai ăn, mắt sao, lim dim Zzz và tự nghỉ 0Hz.\n- Báo bản mới tự động & Cập nhật OTA trong app: Kiểm tra SHA-256 + chữ ký chủ sở hữu trước khi gửi sang trình cài đặt Android (18 quyền Bank-Safe, thêm duy nhất REQUEST_INSTALL_PACKAGES, giữ 0 Trợ năng/Overlay/Shizuku).\n- Gọn giao diện & tối ưu RAM: Gỡ Preset thừa ở Studio, Thời tiết trùng ở Thông số, làm mới nút Pro ★ & Pro Hub 2 thẻ nổi bật, thu hồi ~10–12 MB cache Bitmap khi ẩn app. Cài đè trực tiếp giữ nguyên dữ liệu & Pro.",
-  "publishedAt": "2027-01-01",
-  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.2.0",
-  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.2.0/HyperFlow-v3.2.0.apk",
-  "apkFileName": "HyperFlow-v3.2.0.apk",
-  "apkSizeBytes": 3380566,
-  "apkSha256": "bb317c00ceae704a62762676df3a432473f8409b79105c9d026e34c6355246c0"
+  "versionCode": 140,
+  "versionName": "3.3.0",
+  "title": "HyperFlow v3.3.0",
+  "changelog": "- Giao diện Liquid Glass toàn ứng dụng & 9 HyperCard kính lỏng 120Hz: Làm mới màn Tổng quan (lưới 9 thẻ 3×3), Quay phim, 10 màn hình Cài đặt Đảo, chuyển động thích ứng ARR và đồng bộ Giảm hiệu ứng / Tiết kiệm pin.\n- HyperCard Giao hàng & Di chuyển mới (Grab, Xanh SM, ShopeeFood, SPX) có lộ trình 4 bước, chép 1 chạm biển số/PIN/mã đơn và ánh sáng hai tông dịu theo từng hãng.\n- Đảo Tỉ số Thể thao Pro (icon bóng đá, bóng rổ, tennis), Dẫn đường HUD 3D OLED, QR tự cắt viền & chạm phóng to, xóa Ghi chú ghim, Trả lời nhanh bừng sáng khi gõ phím, làm mới icon Đảo Tải xuống & nút ⤢/⤡ trên cả 7 HyperCard.\n- Gia cố tự hồi phục Đảo chính trên HyperOS 4, giữ đúng 18 quyền Bank-Safe (an toàn Ngân hàng & VNeID). Cài đè trực tiếp giữ nguyên dữ liệu & Pro.",
+  "publishedAt": "2027-01-03",
+  "releaseUrl": "https://github.com/dvt05/hyperflow-releases/releases/tag/v3.3.0",
+  "downloadUrl": "https://github.com/dvt05/hyperflow-releases/releases/download/v3.3.0/HyperFlow-v3.3.0.apk",
+  "apkFileName": "HyperFlow-v3.3.0.apk",
+  "apkSizeBytes": 3483317,
+  "apkSha256": "c01fb24f2ab3c19592c10ebceb1800b7e57e67b19f05c153f78c5587ef8e0da0"
 }
